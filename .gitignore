@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets — never commit service-account keys or env files
+.env
+.env*.local
+*sa_key*.json
+*service-account*.json
+.vercel
+.uploads

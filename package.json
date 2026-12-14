@@ -1,0 +1,32 @@
+{
+  "name": "frido-pendency-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Frido Dispatch Pulse: CPT / SLA breach and pendency dashboard on Unicommerce sale order data (BigQuery, read-only)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "parity": "tsx --conditions=react-server scripts/parity.ts"
+  },
+  "dependencies": {
+    "@google-cloud/bigquery": "^9.6.1",
+    "@supabase/supabase-js": "^2.120.0",
+    "next": "^16.4.6",
+    "papaparse": "^5.7.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/papaparse": "^5.5.2",
+    "@types/react": "^19.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
